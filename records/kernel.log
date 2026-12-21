@@ -1,0 +1,117 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+compiling Flow.Cartesian
+compiling Flow.Rearrange
+compiling Flow.Feed
+compiling Flow.Tape
+compiling Flow.Saturation
+compiling Flow.Protocol
+'FullCuts.exact_protocol_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Flow.Ports
+compiling Flow.Rotate
+compiling Flow.Margins
+compiling Flow.Switches
+compiling Flow.Circuit
+compiling Flow.Realize
+'FullCuts.Plan.achieves_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Flow.Cycles
+compiling Flow.Clauses
+compiling Flow.Build
+compiling Flow.Arithmetic
+compiling Flow.Spectrum
+'FullCuts.all_spectra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullCuts.multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullCuts.spectrum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Spectrum
+compiling Flow.Window
+'FullCuts.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Flow.Ballot
+'FullCuts.sat_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullCuts.at_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullCuts.threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullCuts.network_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Flow.IntegerRows
+compiling Flow.PositiveRay
+compiling Flow.SparseTable
+compiling Flow.AtomBound
+'FullCuts.first_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullCuts.compare_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Flow.Period
+'FullCuts.regularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullCuts.tail_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Flow.Decisions
+'FullCuts.single_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullCuts.same_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Flow.Pairing
+'FullCuts.compress_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Lengths
+compiling LengthsAudit
+FullCuts.exact_protocol_iff depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.compile depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.generate depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.spectrum_iff depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.multiples depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.network_threshold depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.sat_window depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.single_exception depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.compare_lengths depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.same_spectrum depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.first_bound depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.regularity depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.tail_test depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.compress_patterns depends on axioms [propext, Classical.choice, Quot.sound]
+Checked 488 project declarations in modules [Flow.Protocol,
+ Flow.Saturation,
+ Flow.Rearrange,
+ Flow.Tape,
+ Flow.Feed,
+ Flow.Cartesian,
+ Flow.Clauses,
+ Flow.Rotate,
+ Flow.Ports,
+ Flow.Realize,
+ Flow.Circuit,
+ Flow.Switches,
+ Flow.Margins,
+ Flow.Cycles,
+ Flow.Spectrum,
+ Flow.Arithmetic,
+ Flow.Build,
+ Flow.Ballot,
+ Flow.Window,
+ Flow.Decisions,
+ Flow.AtomBound,
+ Flow.SparseTable,
+ Flow.IntegerRows,
+ Flow.PositiveRay,
+ Flow.Period,
+ Flow.Pairing]
+replaying Flow.Cartesian
+replaying Flow.Rearrange
+replaying Flow.Feed
+replaying Flow.Tape
+replaying Flow.Saturation
+replaying Flow.Protocol
+replaying Flow.Ports
+replaying Flow.Rotate
+replaying Flow.Margins
+replaying Flow.Switches
+replaying Flow.Circuit
+replaying Flow.Realize
+replaying Flow.Cycles
+replaying Flow.Clauses
+replaying Flow.Build
+replaying Flow.Arithmetic
+replaying Flow.Spectrum
+replaying Spectrum
+replaying Flow.Window
+replaying Flow.Ballot
+replaying Flow.IntegerRows
+replaying Flow.PositiveRay
+replaying Flow.SparseTable
+replaying Flow.AtomBound
+replaying Flow.Period
+replaying Flow.Decisions
+replaying Flow.Pairing
+replaying Lengths
+replaying LengthsAudit
+PASS compiled and replayed 29 modules. Audited 14 endpoints.

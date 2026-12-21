@@ -1,0 +1,10 @@
+unique table 51 vertices, 162 edges, denominator 2
+unique table 72 vertices, 243 edges, denominator 3
+unique table 450 vertices, 1620 edges, denominator 5
+unique table 561 vertices, 2025 edges, denominator 7
+unique table 672 vertices, 2430 edges, denominator 11
+unique table 672 vertices, 2430 edges, denominator 17
+two-bit window: four assignments, lengths 5 and 6; 4557 vertices, 16605 edges
+single-exception examples at 1, 7 and 4101 passed
+pattern compression: 1280 exact comparisons through length 24
+PASS exact diagnostics and 13 rejected faults

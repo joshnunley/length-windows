@@ -1,0 +1,15 @@
+# Feasible block lengths in three-pair undirected networks
+
+Verification companion for the manuscript by Joshua Nunley. The paper studies exact recovery at prescribed integer demands with arbitrary deterministic interaction on a fixed schedule. A shared unit edge has a product alphabet budget of 2^m over both directions. In the balanced layered class every successful protocol gives an integer table with margins scaled by m. A table gives a three-round routing.
+
+Start with the [statement map](PROOFS.md) and [replay instructions](VERIFY.md). The entire development uses Lean 4.34.1 and Mathlib. Small independent examples use only Python's standard library.
+
+```sh
+python3 -B replay.py --quick
+# After installing the pinned dependencies
+lake env python3 -B replay.py
+```
+
+The [top-level imports](Lengths.lean) include the arbitrary finite schedule, its conversion to a grid, the converse, rotation construction, projected Boolean windows, generator and comparison bounds and pattern matching. The [audit](LengthsAudit.lean) checks named dependencies and axioms. [Reference logs](records/) document the results. No numerical experiment supplies a theorem premise.
+
+The bounded-pathwidth reductions, asymptotic representation law and complexity classifications use additional written proofs. The formalization concerns exact finite schedules. It gives no general statement about coding advantage at other rates. OpenAI Codex developed the mathematics, verification and manuscript under the author's direction.
