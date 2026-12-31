@@ -43,6 +43,28 @@ compiling Flow.Decisions
 'FullCuts.same_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
 compiling Flow.Pairing
 'FullCuts.compress_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling Flow.Network
+compiling Flow.Embed
+compiling Flow.Shape
+compiling Flow.Ordered
+compiling Flow.Realized
+compiling Flow.Steps
+compiling Flow.Program
+compiling Flow.Chunk
+compiling Flow.Dense
+compiling Flow.Prune
+compiling Flow.Carries
+compiling Flow.Size
+compiling Flow.Count
+compiling Flow.Order
+compiling Flow.Bits
+compiling Flow.Gates
+compiling Flow.Reads
+compiling Flow.Narrow
+compiling Flow.Families
+compiling Flow.Concat
+compiling Flow.Routing
+compiling Flow.Statements
 compiling Lengths
 compiling LengthsAudit
 FullCuts.exact_protocol_iff depends on axioms [propext, Classical.choice, Quot.sound]
@@ -59,7 +81,26 @@ FullCuts.first_bound depends on axioms [propext, Classical.choice, Quot.sound]
 FullCuts.regularity depends on axioms [propext, Classical.choice, Quot.sound]
 FullCuts.tail_test depends on axioms [propext, Classical.choice, Quot.sound]
 FullCuts.compress_patterns depends on axioms [propext, Classical.choice, Quot.sound]
-Checked 488 project declarations in modules [Flow.Protocol,
+FullCuts.boolean_windows depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.rotation_graph depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.compile_narrow depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.membership_certificate depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.tail_certificate depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.containment_certificate depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.single_length depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.comparison depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.window_answers depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.narrow_answers depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.narrow_single depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.families depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.all_spectra_graph depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.multiples_graph depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.list_size depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.representation_size depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.three_cuts depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.shift_and_tail depends on axioms [propext, Classical.choice, Quot.sound]
+FullCuts.atoms depends on axioms [propext, Classical.choice, Quot.sound]
+Checked 1179 project declarations in modules [Flow.Protocol,
  Flow.Saturation,
  Flow.Rearrange,
  Flow.Tape,
@@ -84,7 +125,29 @@ Checked 488 project declarations in modules [Flow.Protocol,
  Flow.IntegerRows,
  Flow.PositiveRay,
  Flow.Period,
- Flow.Pairing]
+ Flow.Pairing,
+ Flow.Statements,
+ Flow.Prune,
+ Flow.Realized,
+ Flow.Network,
+ Flow.Shape,
+ Flow.Embed,
+ Flow.Narrow,
+ Flow.Ordered,
+ Flow.Concat,
+ Flow.Reads,
+ Flow.Steps,
+ Flow.Program,
+ Flow.Families,
+ Flow.Gates,
+ Flow.Bits,
+ Flow.Order,
+ Flow.Carries,
+ Flow.Size,
+ Flow.Chunk,
+ Flow.Dense,
+ Flow.Count,
+ Flow.Routing]
 replaying Flow.Cartesian
 replaying Flow.Rearrange
 replaying Flow.Feed
@@ -112,6 +175,28 @@ replaying Flow.AtomBound
 replaying Flow.Period
 replaying Flow.Decisions
 replaying Flow.Pairing
+replaying Flow.Network
+replaying Flow.Embed
+replaying Flow.Shape
+replaying Flow.Ordered
+replaying Flow.Realized
+replaying Flow.Steps
+replaying Flow.Program
+replaying Flow.Chunk
+replaying Flow.Dense
+replaying Flow.Prune
+replaying Flow.Carries
+replaying Flow.Size
+replaying Flow.Count
+replaying Flow.Order
+replaying Flow.Bits
+replaying Flow.Gates
+replaying Flow.Reads
+replaying Flow.Narrow
+replaying Flow.Families
+replaying Flow.Concat
+replaying Flow.Routing
+replaying Flow.Statements
 replaying Lengths
 replaying LengthsAudit
-PASS compiled and replayed 29 modules. Audited 14 endpoints.
+PASS compiled and replayed 51 modules. Audited 33 endpoints.
